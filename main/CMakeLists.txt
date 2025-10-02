@@ -1,0 +1,24 @@
+idf_component_register(
+    SRCS 
+        "main.c"
+        "bluetooth_hfp_handler.c"
+        "usb_audio_handler_simple.c"
+        "audio_bridge.c"
+        "i2s_output.c"
+    "pcm_uart_stream.c"
+    "lcd_status_lgfx.cpp"
+    "axp192_core2.c"
+    "status_led.c"
+    INCLUDE_DIRS 
+        "."
+    REQUIRES 
+        nvs_flash
+        esp_timer
+        esp_system
+        esp_common
+        freertos
+        bt
+        driver
+    esp_lcd
+    m5gfx
+)
